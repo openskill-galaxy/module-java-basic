@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-java-basic-exam-1",
-    "slug": "final-exam",
-    "title": "Java 程序设计与后端基础 核心期末综合自测",
-    "summary": "全面检验您对 Java 程序设计与后端基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "Java 基础入门测验",
+    "summary": "覆盖基本类型、面向对象、字符串与集合入门知识，检验 Java 基础掌握情况。",
     "difficulty": "easy",
     "questionIds": [
       "mod-java-basic-q-1",
@@ -11,21 +11,56 @@
       "mod-java-basic-q-3",
       "mod-java-basic-q-4",
       "mod-java-basic-q-5",
-      "mod-java-basic-q-6"
+      "mod-java-basic-q-15",
+      "mod-java-basic-q-19",
+      "mod-java-basic-q-20",
+      "mod-java-basic-q-6",
+      "mod-java-basic-q-12"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-java-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "Java 程序设计与后端基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "Java 进阶强化测验",
+    "summary": "聚焦集合原理、并发编程、JDBC 与异常处理等进阶主题，强化核心机制理解。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-java-basic-q-1",
-      "mod-java-basic-q-2",
-      "mod-java-basic-q-3"
+      "mod-java-basic-q-6",
+      "mod-java-basic-q-7",
+      "mod-java-basic-q-8",
+      "mod-java-basic-q-9",
+      "mod-java-basic-q-10",
+      "mod-java-basic-q-11",
+      "mod-java-basic-q-16",
+      "mod-java-basic-q-17",
+      "mod-java-basic-q-21",
+      "mod-java-basic-q-22",
+      "mod-java-basic-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-java-basic-exam-3",
+    "slug": "final-exam",
+    "title": "Java 综合模拟考试",
+    "summary": "综合考查 JVM、GC、并发与工程实践，模拟真实面试与考试难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-java-basic-q-9",
+      "mod-java-basic-q-10",
+      "mod-java-basic-q-11",
+      "mod-java-basic-q-13",
+      "mod-java-basic-q-14",
+      "mod-java-basic-q-16",
+      "mod-java-basic-q-18",
+      "mod-java-basic-q-21",
+      "mod-java-basic-q-22",
+      "mod-java-basic-q-23",
+      "mod-java-basic-q-24",
+      "mod-java-basic-q-7"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

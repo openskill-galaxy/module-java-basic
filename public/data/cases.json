@@ -5,11 +5,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001107",
-      "java-q-000773",
-      "java-q-001463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -29,11 +25,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000117",
-      "java-q-003441",
-      "java-q-000664"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -53,11 +45,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002113",
-      "java-q-003242",
-      "java-q-002490"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -77,11 +65,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000712",
-      "java-q-001223",
-      "java-q-001174"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -101,11 +85,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001595",
-      "java-q-000416",
-      "java-q-000082"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -125,11 +105,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001791",
-      "java-q-003287",
-      "java-q-003342"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -149,11 +125,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001090",
-      "java-q-000661",
-      "java-q-002775"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -173,11 +145,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001809",
-      "java-q-003569",
-      "java-q-000501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -197,11 +165,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002006",
-      "java-q-002087",
-      "java-q-001327"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -221,11 +185,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001155",
-      "java-q-001138",
-      "java-q-000126"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -245,11 +205,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003694",
-      "java-q-002867",
-      "java-q-002160"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -269,11 +225,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001380",
-      "java-q-003034",
-      "java-q-003269"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -293,11 +245,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000484",
-      "java-q-001415",
-      "java-q-002420"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -317,11 +265,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001085",
-      "java-q-000325",
-      "java-q-001455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -341,11 +285,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003642",
-      "java-q-000023",
-      "java-q-001971"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -365,11 +305,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000290",
-      "java-q-002511",
-      "java-q-003657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -389,11 +325,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002895",
-      "java-q-000743",
-      "java-q-002635"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -413,11 +345,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001902",
-      "java-q-000369",
-      "java-q-000855"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -437,11 +365,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003669",
-      "java-q-000773",
-      "java-q-001490"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -461,11 +385,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001786",
-      "java-q-000208",
-      "java-q-003085"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -485,11 +405,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002128",
-      "java-q-000361",
-      "java-q-000635"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -509,11 +425,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000937",
-      "java-q-002613",
-      "java-q-000438"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -533,11 +445,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003632",
-      "java-q-000715",
-      "java-q-001261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -557,11 +465,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002289",
-      "java-q-002049",
-      "java-q-003465"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -581,11 +485,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003256",
-      "java-q-003207",
-      "java-q-002649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -605,11 +505,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002252",
-      "java-q-001923",
-      "java-q-003502"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -629,11 +525,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002031",
-      "java-q-002672",
-      "java-q-002637"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -653,11 +545,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002909",
-      "java-q-002071",
-      "java-q-003550"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -677,11 +565,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003345",
-      "java-q-000703",
-      "java-q-001391"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -701,11 +585,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003419",
-      "java-q-000868",
-      "java-q-003250"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -725,11 +605,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001062",
-      "java-q-002767",
-      "java-q-000287"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -749,11 +625,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000317",
-      "java-q-002290",
-      "java-q-002059"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -773,11 +645,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002272",
-      "java-q-001688",
-      "java-q-001644"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -797,11 +665,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003022",
-      "java-q-000594",
-      "java-q-002487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -821,11 +685,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001931",
-      "java-q-001094",
-      "java-q-000349"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -845,11 +705,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001953",
-      "java-q-003647",
-      "java-q-001564"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -869,11 +725,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002918",
-      "java-q-002091",
-      "java-q-002793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -893,11 +745,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003669",
-      "java-q-002546",
-      "java-q-003092"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -917,11 +765,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003433",
-      "java-q-002771",
-      "java-q-000857"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -941,11 +785,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000411",
-      "java-q-000827",
-      "java-q-003385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -965,11 +805,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001136",
-      "java-q-002898",
-      "java-q-001639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -989,11 +825,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001586",
-      "java-q-001116",
-      "java-q-000280"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000770",
-      "java-q-001923",
-      "java-q-002800"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001745",
-      "java-q-001003",
-      "java-q-003609"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000794",
-      "java-q-000043",
-      "java-q-002863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000460",
-      "java-q-002166",
-      "java-q-002854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000757",
-      "java-q-001864",
-      "java-q-001312"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001787",
-      "java-q-001981",
-      "java-q-003304"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001810",
-      "java-q-003448",
-      "java-q-001743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000800",
-      "java-q-000778",
-      "java-q-000458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003295",
-      "java-q-002202",
-      "java-q-002037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000477",
-      "java-q-002696",
-      "java-q-002020"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001912",
-      "java-q-001381",
-      "java-q-003565"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000097",
-      "java-q-000937",
-      "java-q-002610"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003378",
-      "java-q-001694",
-      "java-q-003589"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000249",
-      "java-q-000850",
-      "java-q-001360"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002302",
-      "java-q-001792",
-      "java-q-001725"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002459",
-      "java-q-002483",
-      "java-q-000005"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000837",
-      "java-q-000157",
-      "java-q-001879"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000966",
-      "java-q-001510",
-      "java-q-000404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003099",
-      "java-q-003393",
-      "java-q-002321"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002523",
-      "java-q-000156",
-      "java-q-003443"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000787",
-      "java-q-002878",
-      "java-q-001861"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003210",
-      "java-q-000854",
-      "java-q-001792"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002633",
-      "java-q-003081",
-      "java-q-001186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-003164",
-      "java-q-000495",
-      "java-q-002840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001430",
-      "java-q-002016",
-      "java-q-001922"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001751",
-      "java-q-002428",
-      "java-q-000709"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002676",
-      "java-q-001370",
-      "java-q-002813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002839",
-      "java-q-001030",
-      "java-q-002290"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001443",
-      "java-q-003053",
-      "java-q-000918"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001860",
-      "java-q-003134",
-      "java-q-001191"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001620",
-      "java-q-001380",
-      "java-q-002381"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-002766",
-      "java-q-000973",
-      "java-q-002156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001145",
-      "java-q-001852",
-      "java-q-000618"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001136",
-      "java-q-000791",
-      "java-q-001991"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000319",
-      "java-q-000297",
-      "java-q-001716"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001323",
-      "java-q-000580",
-      "java-q-002479"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-000648",
-      "java-q-001835",
-      "java-q-000837"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "java-q-001322",
-      "java-q-001906",
-      "java-q-000334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003663",
-      "java-q-002452",
-      "java-q-000309"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002786",
-      "java-q-001474",
-      "java-q-002111"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001567",
-      "java-q-001652",
-      "java-q-003611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000410",
-      "java-q-000279",
-      "java-q-001186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000788",
-      "java-q-000088",
-      "java-q-003036"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000740",
-      "java-q-000253",
-      "java-q-001662"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000314",
-      "java-q-001018",
-      "java-q-002848"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003304",
-      "java-q-000171",
-      "java-q-000261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000963",
-      "java-q-001269",
-      "java-q-001635"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001365",
-      "java-q-000532",
-      "java-q-000458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000420",
-      "java-q-003213",
-      "java-q-000585"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002380",
-      "java-q-003225",
-      "java-q-003559"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002170",
-      "java-q-001275",
-      "java-q-001932"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001137",
-      "java-q-002025",
-      "java-q-001311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003323",
-      "java-q-000790",
-      "java-q-003407"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003662",
-      "java-q-000484",
-      "java-q-001894"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002419",
-      "java-q-001611",
-      "java-q-002071"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002252",
-      "java-q-001590",
-      "java-q-000895"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003321",
-      "java-q-001823",
-      "java-q-000977"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001287",
-      "java-q-001708",
-      "java-q-000132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001418",
-      "java-q-000920",
-      "java-q-001047"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002401",
-      "java-q-000029",
-      "java-q-002953"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000986",
-      "java-q-001966",
-      "java-q-000089"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002507",
-      "java-q-002137",
-      "java-q-000232"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000345",
-      "java-q-000098",
-      "java-q-002093"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000563",
-      "java-q-001345",
-      "java-q-002489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000970",
-      "java-q-003489",
-      "java-q-000498"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002518",
-      "java-q-003548",
-      "java-q-003610"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003537",
-      "java-q-000380",
-      "java-q-000716"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002372",
-      "java-q-001941",
-      "java-q-000035"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000288",
-      "java-q-001897",
-      "java-q-002359"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001148",
-      "java-q-001481",
-      "java-q-003640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002654",
-      "java-q-001839",
-      "java-q-000838"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000166",
-      "java-q-000644",
-      "java-q-002640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000519",
-      "java-q-002124",
-      "java-q-001903"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003423",
-      "java-q-001484",
-      "java-q-001828"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001115",
-      "java-q-001002",
-      "java-q-002560"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000616",
-      "java-q-003234",
-      "java-q-003217"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002918",
-      "java-q-001945",
-      "java-q-000131"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003495",
-      "java-q-002515",
-      "java-q-002662"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003578",
-      "java-q-001986",
-      "java-q-003410"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000884",
-      "java-q-000731",
-      "java-q-001552"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003114",
-      "java-q-002899",
-      "java-q-001831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000338",
-      "java-q-001480",
-      "java-q-001008"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000992",
-      "java-q-002444",
-      "java-q-000063"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003040",
-      "java-q-003679",
-      "java-q-001774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000981",
-      "java-q-002551",
-      "java-q-000476"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001521",
-      "java-q-003116",
-      "java-q-003460"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002578",
-      "java-q-000748",
-      "java-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002526",
-      "java-q-003644",
-      "java-q-001826"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000648",
-      "java-q-002170",
-      "java-q-002945"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001575",
-      "java-q-001719",
-      "java-q-002398"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001381",
-      "java-q-000071",
-      "java-q-003123"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003659",
-      "java-q-002806",
-      "java-q-003585"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002835",
-      "java-q-000855",
-      "java-q-002803"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003351",
-      "java-q-000913",
-      "java-q-001782"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002806",
-      "java-q-002977",
-      "java-q-002620"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003157",
-      "java-q-003676",
-      "java-q-000361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003062",
-      "java-q-002858",
-      "java-q-002635"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003099",
-      "java-q-001970",
-      "java-q-003380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000781",
-      "java-q-003474",
-      "java-q-002004"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003558",
-      "java-q-000895",
-      "java-q-000661"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003174",
-      "java-q-003513",
-      "java-q-003567"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002652",
-      "java-q-002418",
-      "java-q-002093"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000775",
-      "java-q-001371",
-      "java-q-000628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002753",
-      "java-q-001510",
-      "java-q-002138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002304",
-      "java-q-002584",
-      "java-q-001122"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002774",
-      "java-q-003275",
-      "java-q-000200"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003612",
-      "java-q-001353",
-      "java-q-000122"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003008",
-      "java-q-003539",
-      "java-q-002288"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002827",
-      "java-q-001272",
-      "java-q-001994"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003326",
-      "java-q-003171",
-      "java-q-000459"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-000736",
-      "java-q-001794",
-      "java-q-003486"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-002385",
-      "java-q-003319",
-      "java-q-002665"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003579",
-      "java-q-003268",
-      "java-q-002797"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-001839",
-      "java-q-002647",
-      "java-q-002968"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003515",
-      "java-q-000528",
-      "java-q-000929"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003401",
-      "java-q-002693",
-      "java-q-000391"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003219",
-      "java-q-003436",
-      "java-q-000631"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "java-q-003364",
-      "java-q-000432",
-      "java-q-002117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001318",
-      "java-q-002045",
-      "java-q-002795"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001233",
-      "java-q-001023",
-      "java-q-001725"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000726",
-      "java-q-003197",
-      "java-q-000836"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001828",
-      "java-q-003617",
-      "java-q-000329"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001375",
-      "java-q-003163",
-      "java-q-000843"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002307",
-      "java-q-001560",
-      "java-q-001876"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002194",
-      "java-q-000246",
-      "java-q-001728"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003326",
-      "java-q-001389",
-      "java-q-002296"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002180",
-      "java-q-003514",
-      "java-q-000711"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001976",
-      "java-q-000491",
-      "java-q-001377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000696",
-      "java-q-000162",
-      "java-q-001424"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002537",
-      "java-q-001731",
-      "java-q-002782"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001885",
-      "java-q-000986",
-      "java-q-001225"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000985",
-      "java-q-001647",
-      "java-q-001561"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003599",
-      "java-q-002047",
-      "java-q-003204"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000438",
-      "java-q-001021",
-      "java-q-001109"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001774",
-      "java-q-000371",
-      "java-q-000598"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003346",
-      "java-q-000271",
-      "java-q-000685"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002941",
-      "java-q-001811",
-      "java-q-000513"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001081",
-      "java-q-001895",
-      "java-q-002436"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000409",
-      "java-q-000508",
-      "java-q-003546"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001877",
-      "java-q-003487",
-      "java-q-003611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000510",
-      "java-q-002245",
-      "java-q-003334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003571",
-      "java-q-001629",
-      "java-q-002485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000562",
-      "java-q-003310",
-      "java-q-003241"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002990",
-      "java-q-002865",
-      "java-q-000025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000642",
-      "java-q-003631",
-      "java-q-003195"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001972",
-      "java-q-002956",
-      "java-q-000609"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003497",
-      "java-q-003292",
-      "java-q-001298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001417",
-      "java-q-000795",
-      "java-q-003497"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001458",
-      "java-q-000479",
-      "java-q-002607"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003089",
-      "java-q-002068",
-      "java-q-002147"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002356",
-      "java-q-001631",
-      "java-q-001532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002734",
-      "java-q-000896",
-      "java-q-003174"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003140",
-      "java-q-000733",
-      "java-q-003299"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000316",
-      "java-q-000506",
-      "java-q-002439"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002663",
-      "java-q-001553",
-      "java-q-003571"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002490",
-      "java-q-003601",
-      "java-q-001657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003244",
-      "java-q-001252",
-      "java-q-001717"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000770",
-      "java-q-002525",
-      "java-q-001737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002627",
-      "java-q-002281",
-      "java-q-000500"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001750",
-      "java-q-003193",
-      "java-q-002841"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002434",
-      "java-q-002055",
-      "java-q-001874"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001228",
-      "java-q-002938",
-      "java-q-002876"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002156",
-      "java-q-002730",
-      "java-q-003165"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001413",
-      "java-q-000868",
-      "java-q-000960"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002111",
-      "java-q-001729",
-      "java-q-002699"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001430",
-      "java-q-003491",
-      "java-q-002991"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002503",
-      "java-q-003097",
-      "java-q-002017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000985",
-      "java-q-002310",
-      "java-q-000673"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001425",
-      "java-q-002049",
-      "java-q-003137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000884",
-      "java-q-002869",
-      "java-q-002531"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000792",
-      "java-q-001605",
-      "java-q-003360"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003025",
-      "java-q-003553",
-      "java-q-000700"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002117",
-      "java-q-001406",
-      "java-q-003674"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001112",
-      "java-q-001686",
-      "java-q-002071"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000960",
-      "java-q-001343",
-      "java-q-000075"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001506",
-      "java-q-000163",
-      "java-q-000317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000531",
-      "java-q-002904",
-      "java-q-003385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001308",
-      "java-q-003613",
-      "java-q-003413"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002085",
-      "java-q-003341",
-      "java-q-000726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000182",
-      "java-q-001118",
-      "java-q-000332"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003358",
-      "java-q-001572",
-      "java-q-001245"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001048",
-      "java-q-000981",
-      "java-q-003241"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001586",
-      "java-q-002459",
-      "java-q-002983"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002815",
-      "java-q-001054",
-      "java-q-001670"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000589",
-      "java-q-001469",
-      "java-q-003037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003344",
-      "java-q-000811",
-      "java-q-000950"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002218",
-      "java-q-003051",
-      "java-q-001892"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003089",
-      "java-q-003535",
-      "java-q-000229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过文件读写案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000980",
-      "java-q-000794",
-      "java-q-001897"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件读写案例"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过多线程计数掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003482",
-      "java-q-002236",
-      "java-q-002350"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多线程计数"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过线程安全案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000693",
-      "java-q-000761",
-      "java-q-001694"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "线程安全案例"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过JDBC查询案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002881",
-      "java-q-001719",
-      "java-q-000070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "JDBC查询案例"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过Maven项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000786",
-      "java-q-001586",
-      "java-q-001495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Maven项目案例"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过学生管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001126",
-      "java-q-000655",
-      "java-q-002363"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生管理系统"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过图书管理系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002885",
-      "java-q-001907",
-      "java-q-003367"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "图书管理系统"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过用户登录系统掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002657",
-      "java-q-001700",
-      "java-q-002450"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户登录系统"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过Java面试案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000500",
-      "java-q-001174",
-      "java-q-003269"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Java面试案例"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过后端项目案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002267",
-      "java-q-000274",
-      "java-q-001851"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后端项目案例"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过HelloJava掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000437",
-      "java-q-003698",
-      "java-q-001743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloJava"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过成绩等级判断掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000091",
-      "java-q-000590",
-      "java-q-001731"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过九九乘法表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001241",
-      "java-q-001815",
-      "java-q-001056"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过数组求和掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001616",
-      "java-q-002425",
-      "java-q-003557"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过数组排序掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001784",
-      "java-q-000941",
-      "java-q-001025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过字符串统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001271",
-      "java-q-000749",
-      "java-q-003624"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串统计"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过方法封装掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000927",
-      "java-q-003424",
-      "java-q-003351"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "方法封装"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过递归阶乘掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003218",
-      "java-q-003441",
-      "java-q-001703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归阶乘"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过学生类设计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002129",
-      "java-q-001461",
-      "java-q-003440"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生类设计"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过构造方法案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001866",
-      "java-q-001610",
-      "java-q-002603"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构造方法案例"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过封装案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003480",
-      "java-q-000348",
-      "java-q-001737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "封装案例"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过继承案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003128",
-      "java-q-003452",
-      "java-q-001948"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "继承案例"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过多态案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-003019",
-      "java-q-002011",
-      "java-q-000171"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多态案例"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过抽象类案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001648",
-      "java-q-000529",
-      "java-q-002696"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "抽象类案例"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过接口案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000759",
-      "java-q-001916",
-      "java-q-001053"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口案例"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过equalsHashCode掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002693",
-      "java-q-000055",
-      "java-q-001810"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "equalsHashCode"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过异常处理案例掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-002732",
-      "java-q-001801",
-      "java-q-000018"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "异常处理案例"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过ArrayList学生列表掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000617",
-      "java-q-001419",
-      "java-q-001410"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ArrayList学生列表"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过HashMap词频统计掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-001417",
-      "java-q-002771",
-      "java-q-000293"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HashMap词频统计"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过泛型工具类掌握Java",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "java-q-000046",
-      "java-q-001866",
-      "java-q-001793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "泛型工具类"
     ],

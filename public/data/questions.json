@@ -1,217 +1,770 @@
 [
   {
     "id": "mod-java-basic-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "Java 中，以下哪个关键字用于定义一个不可被继承的类？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "static"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "final"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "abstract"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "sealed 且必须搭配 permits 为空"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 环境依赖搭建与运行机制”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "final 修饰类表示该类不能被继承，如 String 就是 final 类。static 不能修饰顶层类；abstract 表示抽象类必须被继承才能实例化；sealed 是 Java 17 的密封类，需要 permits 指定允许的子类，并非禁止继承。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "面向对象",
+      "关键字"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-java-basic-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "下列关于 Java 基本数据类型的说法，正确的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "int 占 8 字节，取值范围约 ±9.2×10^18"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "char 占 2 字节，可以存储一个 Unicode（BMP）字符"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "boolean 明确规定占 1 位"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "double 是单精度浮点数"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 配置文件覆盖与属性解析”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "char 在 Java 中占 2 字节（16 位），采用 UTF-16 编码，可表示基本多文种平面字符。int 占 4 字节；boolean 的存储大小 JVM 规范未明确规定；double 是双精度（8 字节），float 才是单精度。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "基本类型"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-java-basic-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "以下哪种集合实现是线程不安全且允许存储 null 键的？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "Hashtable"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "ConcurrentHashMap"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "HashMap"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "TreeMap（使用自然排序时）"
       }
     ],
     "answer": [
-      "0"
+      "C"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 API 接口规范与数据通信”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "HashMap 线程不安全，允许一个 null 键和多个 null 值。Hashtable 和 ConcurrentHashMap 均不允许 null 键值；TreeMap 使用自然排序时插入 null 键会抛出 NullPointerException。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "集合",
+      "HashMap"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-java-basic-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "在 Maven 项目中，声明依赖的坐标不包括以下哪一项？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "groupId"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "artifactId"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "version"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "packageName"
       }
     ],
     "answer": [
-      "0"
+      "D"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 核心控制器与数据校验机制”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "Maven 依赖坐标由 groupId、artifactId、version（GAV）唯一确定，可选 classifier 和 type。packageName 不是 Maven 坐标的组成部分，它是 Java 源码层面的概念。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "Maven",
+      "构建工具"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-java-basic-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "Java 中 String、StringBuilder、StringBuffer 三者的主要区别，下列说法正确的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "String 可变，StringBuilder 不可变"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "StringBuffer 的方法大多用 synchronized 修饰，线程安全"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "StringBuilder 线程安全，性能低于 StringBuffer"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "三者都不可变"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "String 不可变；StringBuilder 可变且线程不安全但单线程性能更好；StringBuffer 可变且方法用 synchronized 修饰保证线程安全，性能略低。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "String",
+      "线程安全"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "执行以下代码的输出是？\n\nInteger a = 127, b = 127;\nInteger c = 128, d = 128;\nSystem.out.println((a == b) + \",\" + (c == d));",
+    "options": [
+      {
+        "key": "A",
+        "text": "true,true"
+      },
+      {
+        "key": "B",
+        "text": "true,false"
+      },
+      {
+        "key": "C",
+        "text": "false,false"
+      },
+      {
+        "key": "D",
+        "text": "false,true"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Integer 自动装箱通过 Integer.valueOf() 实现，默认缓存 -128~127 的对象。127 命中缓存，a 与 b 指向同一对象故 ==为 true；128 超出缓存范围会新建对象，c 与 d 引用不同，== 为 false。比较包装类型数值应使用 equals()。",
+    "tags": [
+      "自动装箱",
+      "Integer缓存"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "关于 Java 中的重载（Overload）与重写（Override），下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "重载要求方法名和参数列表都相同"
+      },
+      {
+        "key": "B",
+        "text": "重写发生在同一个类中"
+      },
+      {
+        "key": "C",
+        "text": "重写的方法不能声明比父类方法更宽泛的受检异常"
+      },
+      {
+        "key": "D",
+        "text": "重载的返回值类型必须相同"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "重写要求子类方法抛出的受检异常不能比父类更宽泛（可以更少或是其子类）。重载是同类中方法名相同、参数列表不同；重写发生在父子类之间；重载对返回值类型没有约束（但仅返回值不同不构成重载）。",
+    "tags": [
+      "面向对象",
+      "多态"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "使用 JDBC 操作数据库时，为防止 SQL 注入，推荐的做法是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用 Statement 拼接用户输入的字符串"
+      },
+      {
+        "key": "B",
+        "text": "使用 PreparedStatement 并通过占位符 ? 传参"
+      },
+      {
+        "key": "C",
+        "text": "对用户输入手动做 replace(\"'\",\"\") 处理后再拼接"
+      },
+      {
+        "key": "D",
+        "text": "把 SQL 全部转成大写再执行"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "PreparedStatement 预编译 SQL，参数通过占位符绑定，数据库将参数只当作数据而非 SQL 语法处理，从根本上防止注入。字符串拼接和简单替换都可被绕过，大小写转换与注入无关。",
+    "tags": [
+      "JDBC",
+      "安全"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "关于 Java 线程池 ThreadPoolExecutor 的任务提交流程，正确的顺序是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "核心线程 → 最大线程 → 阻塞队列 → 拒绝策略"
+      },
+      {
+        "key": "B",
+        "text": "核心线程 → 阻塞队列 → 最大线程 → 拒绝策略"
+      },
+      {
+        "key": "C",
+        "text": "阻塞队列 → 核心线程 → 最大线程 → 拒绝策略"
+      },
+      {
+        "key": "D",
+        "text": "最大线程 → 核心线程 → 阻塞队列 → 拒绝策略"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "提交任务时：当前线程数小于 corePoolSize 则创建核心线程；否则尝试放入阻塞队列；队列满则继续创建线程直到 maximumPoolSize；仍无法处理则触发拒绝策略（默认 AbortPolicy 抛异常）。",
+    "tags": [
+      "多线程",
+      "线程池"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "HashMap（JDK 8+）在什么条件下会把某个桶中的链表转换为红黑树？",
+    "options": [
+      {
+        "key": "A",
+        "text": "链表长度大于 8 即立刻树化"
+      },
+      {
+        "key": "B",
+        "text": "链表长度达到 8 且数组容量不小于 64 时树化，否则先扩容"
+      },
+      {
+        "key": "C",
+        "text": "元素总数超过负载因子×容量时树化"
+      },
+      {
+        "key": "D",
+        "text": "任意桶冲突超过 2 次就树化"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "JDK 8 中链表长度达到 TREEIFY_THRESHOLD(8) 时，还需数组容量 >= MIN_TREEIFY_CAPACITY(64) 才树化；容量不足 64 时选择扩容来缓解冲突。负载因子触发的是扩容而非树化。",
+    "tags": [
+      "集合",
+      "HashMap",
+      "红黑树"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "关于 volatile 关键字的作用，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "保证复合操作（如 i++）的原子性"
+      },
+      {
+        "key": "B",
+        "text": "保证可见性并禁止相关指令重排序"
+      },
+      {
+        "key": "C",
+        "text": "只能修饰方法，不能修饰变量"
+      },
+      {
+        "key": "D",
+        "text": "作用与 synchronized 完全等价"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "volatile 保证被修饰变量对所有线程的可见性，并通过内存屏障禁止指令重排序，但不保证复合操作的原子性（i++ 包含读-改-写三步）。它只能修饰成员变量；synchronized 还提供互斥性，两者不等价。",
+    "tags": [
+      "多线程",
+      "JMM",
+      "volatile"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "try-with-resources 语法要求资源类实现哪个接口？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Serializable"
+      },
+      {
+        "key": "B",
+        "text": "Cloneable"
+      },
+      {
+        "key": "C",
+        "text": "AutoCloseable"
+      },
+      {
+        "key": "D",
+        "text": "Runnable"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "try-with-resources（JDK 7+）要求资源实现 AutoCloseable（或其子接口 Closeable），编译器会在 try 块结束时自动调用 close()，且多个资源按声明的逆序关闭。",
+    "tags": [
+      "异常处理",
+      "资源管理"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "JVM 发生频繁 Full GC 且老年代占用持续上涨，dump 后发现大量业务对象未释放。以下最不可能的原因是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "静态集合持有对象引用未清理导致内存泄漏"
+      },
+      {
+        "key": "B",
+        "text": "缓存未设置过期与容量上限"
+      },
+      {
+        "key": "C",
+        "text": "本地变量在方法结束后未置为 null"
+      },
+      {
+        "key": "D",
+        "text": "ThreadLocal 使用后未 remove 且线程被线程池复用"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "方法结束后栈帧弹出，本地变量随之失效，其引用的对象若无其他引用即可被回收，无需手动置 null，因此 C 最不可能是原因。静态集合、无界缓存、线程池中 ThreadLocal 未 remove 都是典型泄漏来源。",
+    "tags": [
+      "JVM",
+      "GC",
+      "内存泄漏"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "以下代码可能出现的问题是？\n\nclass Singleton {\n  private static Singleton instance;\n  public static Singleton getInstance() {\n    if (instance == null) {\n      synchronized (Singleton.class) {\n        if (instance == null) {\n          instance = new Singleton();\n        }\n      }\n    }\n    return instance;\n  }\n}",
+    "options": [
+      {
+        "key": "A",
+        "text": "双重检查锁写法完全正确，无任何问题"
+      },
+      {
+        "key": "B",
+        "text": "instance 未加 volatile，可能因指令重排序返回未初始化完成的对象"
+      },
+      {
+        "key": "C",
+        "text": "synchronized 加在类对象上会导致死锁"
+      },
+      {
+        "key": "D",
+        "text": "第二次 if 判断是多余的"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "new 操作分为分配内存、初始化、指针赋值三步，可能重排为 1-3-2。另一个线程在外层 if 看到 instance 非 null 但对象尚未初始化完成，从而使用到半初始化对象。正确写法需将 instance 声明为 volatile。第二次判断是必要的，防止重复创建。",
+    "tags": [
+      "多线程",
+      "单例模式",
+      "volatile"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "下列哪些属于 Java 面向对象的三大基本特性？",
+    "options": [
+      {
+        "key": "A",
+        "text": "封装"
+      },
+      {
+        "key": "B",
+        "text": "继承"
+      },
+      {
+        "key": "C",
+        "text": "多态"
+      },
+      {
+        "key": "D",
+        "text": "反射"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "封装、继承、多态是面向对象的三大特性（有时加上抽象称四大）。反射是 Java 运行时动态获取类信息和调用成员的机制，不属于面向对象基本特性。",
+    "tags": [
+      "面向对象"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "关于 Java 集合框架，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ArrayList 底层是动态数组，随机访问是 O(1)"
+      },
+      {
+        "key": "B",
+        "text": "LinkedList 实现了 Deque 接口，可当作双端队列使用"
+      },
+      {
+        "key": "C",
+        "text": "HashSet 底层基于 HashMap 实现"
+      },
+      {
+        "key": "D",
+        "text": "Vector 是线程不安全的"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "ArrayList 基于数组支持 O(1) 随机访问；LinkedList 实现 Deque，可作栈或队列；HashSet 内部用 HashMap 存储元素（值为共享的 PRESENT 对象）。Vector 的方法用 synchronized 修饰，是线程安全的，D 错误。",
+    "tags": [
+      "集合"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "以下哪些方式可以创建并启动一个能执行任务的线程（或将任务交给线程执行）？",
+    "options": [
+      {
+        "key": "A",
+        "text": "继承 Thread 并重写 run()，调用 start()"
+      },
+      {
+        "key": "B",
+        "text": "实现 Runnable 接口，交给 new Thread(r).start()"
+      },
+      {
+        "key": "C",
+        "text": "实现 Callable 接口，配合 FutureTask 或线程池提交"
+      },
+      {
+        "key": "D",
+        "text": "直接调用对象的 run() 方法"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "继承 Thread、实现 Runnable、实现 Callable（有返回值、可抛异常）配合线程池或 FutureTask 都是标准方式。直接调用 run() 只是在当前线程中同步执行方法体，不会创建新线程，D 错误。",
+    "tags": [
+      "多线程"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于 JVM 垃圾回收，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可达性分析以 GC Roots 为起点，不可达对象才可能被回收"
+      },
+      {
+        "key": "B",
+        "text": "G1 收集器把堆划分为多个 Region，可预测停顿时间"
+      },
+      {
+        "key": "C",
+        "text": "CMS 收集器采用标记-整理算法，不产生内存碎片"
+      },
+      {
+        "key": "D",
+        "text": "新生代通常采用复制算法，因为对象存活率低"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "可达性分析和 G1 的 Region 化、停顿预测模型描述正确；新生代对象朝生夕死，复制算法只需复制少量存活对象效率高。CMS 采用标记-清除算法，会产生内存碎片，C 错误。",
+    "tags": [
+      "JVM",
+      "GC"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "Java 中接口的成员变量默认都是 public static final 的。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。接口中定义的字段隐式为 public static final 常量，必须在声明时赋值，实现类无法修改。",
+    "tags": [
+      "接口",
+      "面向对象"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "String s = new String(\"abc\"); 这行代码最多会创建两个对象：字符串常量池中的 \"abc\" 和堆中的新 String 对象。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。若常量池尚无 \"abc\" 则先在池中创建一个，再由 new 在堆中创建一个新对象；若池中已有则只创建堆对象一个。",
+    "tags": [
+      "String",
+      "常量池"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-java-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "在 Java 中，finally 块中的 return 语句会覆盖 try 块中的 return 值。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。finally 中的 return 会覆盖 try/catch 中的返回值并吞掉异常，这是公认的坏实践，阿里巴巴 Java 开发手册明确禁止在 finally 中使用 return。",
+    "tags": [
+      "异常处理"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "ConcurrentHashMap 在 JDK 8 中仍然使用分段锁（Segment）机制来保证并发安全。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。JDK 8 移除了 Segment 分段锁，改为 CAS + synchronized 锁单个桶头节点的方式，并发粒度更细；Segment 是 JDK 7 及以前的实现。",
+    "tags": [
+      "集合",
+      "并发"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-java-basic-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "Java 中 == 与 equals() 比较对象时的区别是什么？（简述核心区别）",
+    "options": [],
+    "answer": [
+      "==比较引用地址，equals比较内容|==比较的是引用（地址）是否相同，equals默认比较地址但常被重写为比较内容|==判断是否同一对象，equals判断值是否相等"
+    ],
+    "explanation": "== 对引用类型比较的是两个引用是否指向同一对象（地址）；equals() 在 Object 中默认也是比较地址，但 String、Integer 等类重写后比较内容。重写 equals 时必须同时重写 hashCode 以维持约定。",
+    "tags": [
+      "面向对象",
+      "equals"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-java-basic-c-2",
     "knowledge_points": [],
     "estimated_time": 5
   },
   {
-    "id": "mod-java-basic-q-6",
-    "slug": "question-course-3-7",
-    "type": "single",
-    "stem": "在学习 [Java 程序设计与后端基础] 的过程里，关于“Java 程序设计与后端基础 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
-    "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
-    ],
+    "id": "mod-java-basic-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "简述 JVM 类加载的双亲委派模型的工作过程及其主要作用。",
+    "options": [],
     "answer": [
-      "0"
+      "类加载请求先委派给父加载器，父无法加载才由子加载器加载，保证核心类安全与类的唯一性|收到加载请求先逐层委托父类加载器，父加载器找不到时子加载器才尝试加载，防止核心API被篡改并避免类重复加载"
     ],
-    "explanation": "关于“Java 程序设计与后端基础 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 Java 程序设计与后端基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "双亲委派：类加载器收到请求后先委托父加载器（Application ← Extension/Platform ← Bootstrap），只有父加载器无法完成时子加载器才自己加载。作用：保证 java.lang 等核心类由 Bootstrap 加载不被篡改，且同一个类不会被不同加载器重复加载，保证类的唯一性。",
     "tags": [
-      "Java 程序设计与后端基础",
-      "基础考点"
+      "JVM",
+      "类加载"
     ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "difficulty": "hard",
+    "chapter": "mod-java-basic-c-3",
     "knowledge_points": [],
     "estimated_time": 5
   }
