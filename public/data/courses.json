@@ -1,71 +1,65 @@
 [
   {
     "id": "mod-java-basic-c-1",
-    "title": "Java 程序设计与后端基础 架构原理与初始化",
+    "title": "基本类型与装箱 / 接口与多态",
     "slug": "course-1",
-    "summary": "深度探索 Java 程序设计与后端基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖基本类型、自动装箱、Integer缓存、面向对象、多态、接口。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-java-basic-l-1",
       "mod-java-basic-l-2"
     ],
     "tags": [
-      "Java",
-      "后端开发",
+      "基本类型",
+      "自动装箱",
+      "Integer缓存",
       "面向对象",
-      "集合",
-      "多线程",
-      "JDBC",
-      "Maven",
-      "项目实战"
+      "多态",
+      "接口"
     ]
   },
   {
     "id": "mod-java-basic-c-2",
-    "title": "Java 程序设计与后端基础 核心机制与开发实战",
+    "title": "集合与散列表 / 线程池与内存可见性",
     "slug": "course-2",
-    "summary": "掌握 Java 程序设计与后端基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖集合、HashMap、多线程、线程池、JMM、volatile。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-java-basic-l-3",
       "mod-java-basic-l-4"
     ],
     "tags": [
-      "Java",
-      "后端开发",
-      "面向对象",
       "集合",
+      "HashMap",
       "多线程",
-      "JDBC",
-      "Maven",
-      "项目实战"
+      "线程池",
+      "JMM",
+      "volatile"
     ]
   },
   {
     "id": "mod-java-basic-c-3",
-    "title": "Java 程序设计与后端基础 高级优化与生产部署",
+    "title": "异常处理与资源释放 / 类加载与垃圾回收",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖异常处理、资源管理、JVM、类加载、GC、内存泄漏。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-java-basic-l-5",
       "mod-java-basic-l-6"
     ],
     "tags": [
-      "Java",
-      "后端开发",
-      "面向对象",
-      "集合",
-      "多线程",
-      "JDBC",
-      "Maven",
-      "项目实战"
+      "异常处理",
+      "资源管理",
+      "JVM",
+      "类加载",
+      "GC",
+      "内存泄漏"
     ]
   }
 ]

@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "Java 程序设计与后端",
+  "name": "OpenSkill Galaxy — Java 程序设计与后端基础",
+  "description": "面向Java初学者计算机专业学生和后端开发入门者系统学习Java基础语法面向对象异常集合泛型IO多线程JVM入门JDBCMaven后端基础和项目实战的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-java-basic/",
+  "scope": "/module-java-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

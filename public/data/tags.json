@@ -51,7 +51,8 @@
     "description": "Java标签：java",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "java"
+    "slug": "java-java-tag-006",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-007",
@@ -483,7 +484,8 @@
     "description": "Java标签：Object",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "object"
+    "slug": "object-java-tag-054",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-055",
@@ -582,7 +584,8 @@
     "description": "Java标签：Long",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "long"
+    "slug": "long-java-tag-065",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-066",
@@ -591,7 +594,8 @@
     "description": "Java标签：Double",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "double"
+    "slug": "double-java-tag-066",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-067",
@@ -600,7 +604,8 @@
     "description": "Java标签：Boolean",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "boolean"
+    "slug": "boolean-java-tag-067",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-068",
@@ -618,7 +623,8 @@
     "description": "Java标签：Short",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "short"
+    "slug": "short-java-tag-069",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-070",
@@ -627,7 +633,8 @@
     "description": "Java标签：Byte",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "byte"
+    "slug": "byte-java-tag-070",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-071",
@@ -636,7 +643,8 @@
     "description": "Java标签：Float",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "float"
+    "slug": "float-java-tag-071",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-072",
@@ -708,7 +716,8 @@
     "description": "Java标签：extends",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "extends"
+    "slug": "extends-java-tag-079",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-080",
@@ -726,7 +735,8 @@
     "description": "Java标签：super",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "super"
+    "slug": "super-java-tag-081",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-082",
@@ -960,7 +970,8 @@
     "description": "Java标签：Arrays",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "arrays"
+    "slug": "arrays-java-tag-107",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-108",
@@ -1122,7 +1133,8 @@
     "description": "Java标签：finally",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "finally"
+    "slug": "finally-java-tag-125",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-126",
@@ -1149,7 +1161,8 @@
     "description": "Java标签：throws",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "throws"
+    "slug": "throws-java-tag-128",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-129",
@@ -1158,7 +1171,8 @@
     "description": "Java标签：throw",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "throw"
+    "slug": "throw-java-tag-129",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-130",
@@ -1482,7 +1496,8 @@
     "description": "Java标签：transient",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "transient"
+    "slug": "transient-java-tag-165",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-166",
@@ -1761,7 +1776,8 @@
     "description": "Java标签：synchronized",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "synchronized"
+    "slug": "synchronized-java-tag-196",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-197",
@@ -1842,7 +1858,8 @@
     "description": "Java标签：volatile",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "volatile"
+    "slug": "volatile-java-tag-205",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-206",
@@ -1896,7 +1913,8 @@
     "description": "Java标签：wait",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "wait"
+    "slug": "wait-java-tag-211",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-212",
@@ -1905,7 +1923,8 @@
     "description": "Java标签：notify",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "notify"
+    "slug": "notify-java-tag-212",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-213",
@@ -1950,7 +1969,8 @@
     "description": "Java标签：NEW",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "new"
+    "slug": "new-java-tag-217",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-218",
@@ -1959,7 +1979,8 @@
     "description": "Java标签：RUNNABLE",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "runnable"
+    "slug": "runnable-java-tag-218",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-219",
@@ -2463,7 +2484,8 @@
     "description": "Java标签：Class",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "class"
+    "slug": "class-java-tag-274",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-275",
@@ -2589,7 +2611,8 @@
     "description": "Java标签：map",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "map"
+    "slug": "map-java-tag-288",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-289",
@@ -2823,7 +2846,8 @@
     "description": "Java标签：package",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "package"
+    "slug": "package-java-tag-314",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-tag-315",

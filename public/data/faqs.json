@@ -2,7 +2,7 @@
   {
     "id": "java-faq-001",
     "question": "Java和C++区别？",
-    "answer": "Java跨平台自动内存管理C++手动管理。",
+    "answer": "Java 程序通常编译成字节码，由相应平台的虚拟机运行；Java 堆对象通常由垃圾回收器管理。C++ 程序通常编译为目标平台机器码，常用对象生命周期与智能指针管理资源。",
     "category": "Java",
     "tags": [
       "Java"
@@ -72,7 +72,7 @@
   {
     "id": "java-faq-008",
     "question": "volatile的作用？",
-    "answer": "保证可见性禁止指令重排。",
+    "answer": "写 volatile 变量与随后读取同一变量之间存在先行发生关系，有助于在线程间发布状态。它不能把 i++ 这样的读、改、写组合成一个原子操作。",
     "category": "Java",
     "tags": [
       "Java"
@@ -227,7 +227,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-024",
@@ -237,7 +238,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-025",
@@ -247,7 +249,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-026",
@@ -257,7 +260,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-027",
@@ -267,7 +271,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-028",
@@ -277,7 +282,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-029",
@@ -287,7 +293,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-030",
@@ -297,7 +304,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-031",
@@ -307,7 +315,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-032",
@@ -317,7 +326,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-033",
@@ -327,7 +337,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-034",
@@ -337,7 +348,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-035",
@@ -347,7 +359,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-036",
@@ -357,7 +370,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-037",
@@ -367,7 +381,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-038",
@@ -377,7 +392,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-039",
@@ -387,7 +403,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-040",
@@ -397,7 +414,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-041",
@@ -407,7 +425,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-042",
@@ -417,7 +436,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-043",
@@ -427,7 +447,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-044",
@@ -437,7 +458,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-045",
@@ -447,7 +469,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-046",
@@ -457,7 +480,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-047",
@@ -467,7 +491,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-048",
@@ -477,7 +502,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-049",
@@ -487,7 +513,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-050",
@@ -497,7 +524,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-051",
@@ -507,7 +535,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-052",
@@ -517,7 +546,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-053",
@@ -527,7 +557,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-054",
@@ -537,7 +568,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-055",
@@ -547,7 +579,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-056",
@@ -557,7 +590,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-057",
@@ -567,7 +601,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-058",
@@ -577,7 +612,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-059",
@@ -587,7 +623,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-060",
@@ -597,7 +634,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-061",
@@ -607,7 +645,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-062",
@@ -617,7 +656,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-063",
@@ -627,7 +667,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-064",
@@ -637,7 +678,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-065",
@@ -647,7 +689,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-066",
@@ -657,7 +700,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-067",
@@ -667,7 +711,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-068",
@@ -677,7 +722,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-069",
@@ -687,7 +733,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-070",
@@ -697,7 +744,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-071",
@@ -707,7 +755,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-072",
@@ -717,7 +766,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-073",
@@ -727,7 +777,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-074",
@@ -737,7 +788,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-075",
@@ -747,7 +799,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-076",
@@ -757,7 +810,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-077",
@@ -767,7 +821,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-078",
@@ -777,7 +832,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-079",
@@ -787,7 +843,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-080",
@@ -797,7 +854,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-081",
@@ -807,7 +865,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-082",
@@ -817,7 +876,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-083",
@@ -827,7 +887,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-084",
@@ -837,7 +898,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-085",
@@ -847,7 +909,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-086",
@@ -857,7 +920,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-087",
@@ -867,7 +931,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-088",
@@ -877,7 +942,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-089",
@@ -887,7 +953,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-090",
@@ -897,7 +964,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-091",
@@ -907,7 +975,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-092",
@@ -917,7 +986,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-093",
@@ -927,7 +997,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-094",
@@ -937,7 +1008,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-095",
@@ -947,7 +1019,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-096",
@@ -957,7 +1030,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-097",
@@ -967,7 +1041,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-098",
@@ -977,7 +1052,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-099",
@@ -987,7 +1063,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-100",
@@ -997,7 +1074,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-101",
@@ -1007,7 +1085,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-102",
@@ -1017,7 +1096,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-103",
@@ -1027,7 +1107,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-104",
@@ -1037,7 +1118,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-105",
@@ -1047,7 +1129,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-106",
@@ -1057,7 +1140,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-107",
@@ -1067,7 +1151,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-108",
@@ -1077,7 +1162,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-109",
@@ -1087,7 +1173,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-110",
@@ -1097,7 +1184,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-111",
@@ -1107,7 +1195,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-112",
@@ -1117,7 +1206,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-113",
@@ -1127,7 +1217,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-114",
@@ -1137,7 +1228,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-115",
@@ -1147,7 +1239,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-116",
@@ -1157,7 +1250,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-117",
@@ -1167,7 +1261,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-118",
@@ -1177,7 +1272,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-119",
@@ -1187,7 +1283,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-120",
@@ -1197,7 +1294,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-121",
@@ -1207,7 +1305,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-122",
@@ -1217,7 +1316,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-123",
@@ -1227,7 +1327,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-124",
@@ -1237,7 +1338,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-125",
@@ -1247,7 +1349,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-126",
@@ -1257,7 +1360,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-127",
@@ -1267,7 +1371,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-128",
@@ -1277,7 +1382,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-129",
@@ -1287,7 +1393,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-130",
@@ -1297,7 +1404,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-131",
@@ -1307,7 +1415,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-132",
@@ -1317,7 +1426,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-133",
@@ -1327,7 +1437,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-134",
@@ -1337,7 +1448,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-135",
@@ -1347,7 +1459,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-136",
@@ -1357,7 +1470,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-137",
@@ -1367,7 +1481,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-138",
@@ -1377,7 +1492,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-139",
@@ -1387,7 +1503,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-140",
@@ -1397,7 +1514,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-141",
@@ -1407,7 +1525,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-142",
@@ -1417,7 +1536,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-143",
@@ -1427,7 +1547,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-144",
@@ -1437,7 +1558,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-145",
@@ -1447,7 +1569,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-146",
@@ -1457,7 +1580,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-147",
@@ -1467,7 +1591,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-148",
@@ -1477,7 +1602,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-149",
@@ -1487,7 +1613,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-150",
@@ -1497,7 +1624,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-151",
@@ -1507,7 +1635,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-152",
@@ -1517,7 +1646,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-153",
@@ -1527,7 +1657,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-154",
@@ -1537,7 +1668,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-155",
@@ -1547,7 +1679,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-156",
@@ -1557,7 +1690,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-157",
@@ -1567,7 +1701,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-158",
@@ -1577,7 +1712,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-159",
@@ -1587,7 +1723,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-160",
@@ -1597,7 +1734,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-161",
@@ -1607,7 +1745,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-162",
@@ -1617,7 +1756,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-163",
@@ -1627,7 +1767,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-164",
@@ -1637,7 +1778,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-165",
@@ -1647,7 +1789,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-166",
@@ -1657,7 +1800,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-167",
@@ -1667,7 +1811,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-168",
@@ -1677,7 +1822,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-169",
@@ -1687,7 +1833,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-170",
@@ -1697,7 +1844,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-171",
@@ -1707,7 +1855,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-172",
@@ -1717,7 +1866,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-173",
@@ -1727,7 +1877,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-174",
@@ -1737,7 +1888,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-175",
@@ -1747,7 +1899,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-176",
@@ -1757,7 +1910,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-177",
@@ -1767,7 +1921,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-178",
@@ -1777,7 +1932,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-179",
@@ -1787,7 +1943,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-180",
@@ -1797,7 +1954,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-181",
@@ -1807,7 +1965,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-182",
@@ -1817,7 +1976,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-183",
@@ -1827,7 +1987,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-184",
@@ -1837,7 +1998,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-185",
@@ -1847,7 +2009,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-186",
@@ -1857,7 +2020,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-187",
@@ -1867,7 +2031,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-188",
@@ -1877,7 +2042,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-189",
@@ -1887,7 +2053,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-190",
@@ -1897,7 +2064,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-191",
@@ -1907,7 +2075,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-192",
@@ -1917,7 +2086,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-193",
@@ -1927,7 +2097,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-194",
@@ -1937,7 +2108,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-195",
@@ -1947,7 +2119,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-196",
@@ -1957,7 +2130,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-197",
@@ -1967,7 +2141,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-198",
@@ -1977,7 +2152,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-199",
@@ -1987,7 +2163,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-200",
@@ -1997,7 +2174,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-201",
@@ -2007,7 +2185,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-202",
@@ -2017,7 +2196,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-203",
@@ -2027,7 +2207,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-204",
@@ -2037,7 +2218,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-205",
@@ -2047,7 +2229,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-206",
@@ -2057,7 +2240,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-207",
@@ -2067,7 +2251,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-208",
@@ -2077,7 +2262,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-209",
@@ -2087,7 +2273,8 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "java-faq-210",
@@ -2097,6 +2284,7 @@
     "tags": [
       "Java"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   }
 ]

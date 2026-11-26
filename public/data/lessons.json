@@ -3,66 +3,100 @@
     "id": "mod-java-basic-l-1",
     "courseId": "mod-java-basic-c-1",
     "order": 1,
-    "title": "Java 程序设计与后端基础 环境依赖搭建与运行机制",
+    "title": "基本类型与装箱",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# Java 程序设计与后端基础 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括基本类型、自动装箱、Integer缓存。",
+    "contentMarkdown": "## 例题1 · 基本类型\n\n下列关于 Java 基本数据类型的说法，正确的是？\n\n- A. int 占 8 字节，取值范围约 ±9.2×10^18\n- B. char 占 2 字节，可以存储一个 Unicode（BMP）字符\n- C. boolean 明确规定占 1 位\n- D. double 是单精度浮点数\n\n**参考答案**　B\n\nchar 在 Java 中占 2 字节（16 位），采用 UTF-16 编码，可表示基本多文种平面字符。int 占 4 字节；boolean 的存储大小 JVM 规范未明确规定；double 是双精度（8 字节），float 才是单精度。\n\n## 例题2 · Integer缓存\n\n执行以下代码的输出是？\n\nInteger a = 127, b = 127;\nInteger c = 128, d = 128;\nSystem.out.println((a == b) + \",\" + (c == d));\n\n- A. true,true\n- B. true,false\n- C. false,false\n- D. false,true\n\n**参考答案**　B\n\nInteger 自动装箱通过 Integer.valueOf() 实现，默认缓存 -128~127 的对象。127 命中缓存，a 与 b 指向同一对象故 ==为 true；128 超出缓存范围会新建对象，c 与 d 引用不同，== 为 false。比较包装类型数值应使用 equals()。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-2",
+      "mod-java-basic-q-6"
+    ]
   },
   {
     "id": "mod-java-basic-l-2",
     "courseId": "mod-java-basic-c-1",
     "order": 2,
-    "title": "Java 程序设计与后端基础 配置文件覆盖与属性解析",
+    "title": "接口与多态",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# Java 程序设计与后端基础 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括面向对象、多态、接口。",
+    "contentMarkdown": "## 例题1 · 多态\n\n关于 Java 中的重载（Overload）与重写（Override），下列说法正确的是？\n\n- A. 重载要求方法名和参数列表都相同\n- B. 重写发生在同一个类中\n- C. 重写的方法不能声明比父类方法更宽泛的受检异常\n- D. 重载的返回值类型必须相同\n\n**参考答案**　C\n\n重写要求子类方法抛出的受检异常不能比父类更宽泛（可以更少或是其子类）。重载是同类中方法名相同、参数列表不同；重写发生在父子类之间；重载对返回值类型没有约束（但仅返回值不同不构成重载）。\n\n## 例题2 · 面向对象\n\nJava 中接口的成员变量默认都是 public static final 的。\n\n**参考答案**　正确\n\n正确。接口中定义的字段隐式为 public static final 常量，必须在声明时赋值，实现类无法修改。",
+    "knowledgePoints": [
+      "java-kp-0009",
+      "java-kp-0019",
+      "java-kp-0021"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-7",
+      "mod-java-basic-q-19"
+    ]
   },
   {
     "id": "mod-java-basic-l-3",
     "courseId": "mod-java-basic-c-2",
     "order": 1,
-    "title": "Java 程序设计与后端基础 API 接口规范与数据通信",
+    "title": "集合与散列表",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# Java 程序设计与后端基础 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括集合、HashMap。",
+    "contentMarkdown": "## 例题1 · HashMap\n\n以下哪种集合实现是线程不安全且允许存储 null 键的？\n\n- A. Hashtable\n- B. ConcurrentHashMap\n- C. HashMap\n- D. TreeMap（使用自然排序时）\n\n**参考答案**　C\n\nHashMap 线程不安全，允许一个 null 键和多个 null 值。Hashtable 和 ConcurrentHashMap 均不允许 null 键值；TreeMap 使用自然排序时插入 null 键会抛出 NullPointerException。\n\n## 例题2 · 集合\n\n关于 Java 集合框架，下列说法正确的有哪些？\n\n- A. ArrayList 底层是动态数组，随机访问是 O(1)\n- B. LinkedList 实现了 Deque 接口，可当作双端队列使用\n- C. HashSet 底层基于 HashMap 实现\n- D. Vector 是线程不安全的\n\n**参考答案**　A、B、C\n\nArrayList 基于数组支持 O(1) 随机访问；LinkedList 实现 Deque，可作栈或队列；HashSet 内部用 HashMap 存储元素（值为共享的 PRESENT 对象）。Vector 的方法用 synchronized 修饰，是线程安全的，D 错误。",
+    "knowledgePoints": [
+      "java-kp-0031"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-3",
+      "mod-java-basic-q-16"
+    ]
   },
   {
     "id": "mod-java-basic-l-4",
     "courseId": "mod-java-basic-c-2",
     "order": 2,
-    "title": "Java 程序设计与后端基础 核心控制器与数据校验机制",
+    "title": "线程池与内存可见性",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# Java 程序设计与后端基础 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括多线程、线程池、JMM、volatile。",
+    "contentMarkdown": "## 例题1 · 线程池\n\n关于 Java 线程池 ThreadPoolExecutor 的任务提交流程，正确的顺序是？\n\n- A. 核心线程 → 最大线程 → 阻塞队列 → 拒绝策略\n- B. 核心线程 → 阻塞队列 → 最大线程 → 拒绝策略\n- C. 阻塞队列 → 核心线程 → 最大线程 → 拒绝策略\n- D. 最大线程 → 核心线程 → 阻塞队列 → 拒绝策略\n\n**参考答案**　B\n\n提交任务时：当前线程数小于 corePoolSize 则创建核心线程；否则尝试放入阻塞队列；队列满则继续创建线程直到 maximumPoolSize；仍无法处理则触发拒绝策略（默认 AbortPolicy 抛异常）。\n\n## 例题2 · volatile\n\n关于 volatile 关键字的作用，下列说法正确的是？\n\n- A. 保证复合操作（如 i++）的原子性\n- B. 保证可见性并禁止相关指令重排序\n- C. 只能修饰方法，不能修饰变量\n- D. 作用与 synchronized 完全等价\n\n**参考答案**　B\n\nvolatile 保证被修饰变量对所有线程的可见性，并通过内存屏障禁止指令重排序，但不保证复合操作的原子性（i++ 包含读-改-写三步）。它只能修饰成员变量；synchronized 还提供互斥性，两者不等价。",
+    "knowledgePoints": [
+      "java-kp-0040"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-9",
+      "mod-java-basic-q-11"
+    ]
   },
   {
     "id": "mod-java-basic-l-5",
     "courseId": "mod-java-basic-c-3",
     "order": 1,
-    "title": "Java 程序设计与后端基础 缓存优化与垃圾回收调优",
+    "title": "异常处理与资源释放",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# Java 程序设计与后端基础 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括异常处理、资源管理。",
+    "contentMarkdown": "## 例题1 · 资源管理\n\ntry-with-resources 语法要求资源类实现哪个接口？\n\n- A. Serializable\n- B. Cloneable\n- C. AutoCloseable\n- D. Runnable\n\n**参考答案**　C\n\ntry-with-resources（JDK 7+）要求资源实现 AutoCloseable（或其子接口 Closeable），编译器会在 try 块结束时自动调用 close()，且多个资源按声明的逆序关闭。\n\n## 例题2 · 异常处理\n\n在 Java 中，finally 块中的 return 语句会覆盖 try 块中的 return 值。\n\n**参考答案**　正确\n\n正确。finally 中的 return 会覆盖 try/catch 中的返回值并吞掉异常，这是公认的坏实践，阿里巴巴 Java 开发手册明确禁止在 finally 中使用 return。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-12",
+      "mod-java-basic-q-21"
+    ]
   },
   {
     "id": "mod-java-basic-l-6",
     "courseId": "mod-java-basic-c-3",
     "order": 2,
-    "title": "Java 程序设计与后端基础 可观测性日志与分布式链路监控",
+    "title": "类加载与垃圾回收",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# Java 程序设计与后端基础 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `Java 程序设计与后端基础` 的开发实践中，`Java 程序设计与后端基础 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Java 程序设计与后端基础 生产实践示例\nconsole.log(\"Initializing Java 程序设计与后端基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括JVM、类加载、GC、内存泄漏。",
+    "contentMarkdown": "## 例题1 · 类加载\n\n简述 JVM 类加载的双亲委派模型的工作过程及其主要作用。\n\n**参考答案**　类加载请求先委派给父加载器，父无法加载才由子加载器加载，保证核心类安全与类的唯一性|收到加载请求先逐层委托父类加载器，父加载器找不到时子加载器才尝试加载，防止核心API被篡改并避免类重复加载\n\n双亲委派：类加载器收到请求后先委托父加载器（Application ← Extension/Platform ← Bootstrap），只有父加载器无法完成时子加载器才自己加载。作用：保证 java.lang 等核心类由 Bootstrap 加载不被篡改，且同一个类不会被不同加载器重复加载，保证类的唯一性。\n\n## 例题2 · 内存泄漏\n\nJVM 发生频繁 Full GC 且老年代占用持续上涨，dump 后发现大量业务对象未释放。以下最不可能的原因是？\n\n- A. 静态集合持有对象引用未清理导致内存泄漏\n- B. 缓存未设置过期与容量上限\n- C. 本地变量在方法结束后未置为 null\n- D. ThreadLocal 使用后未 remove 且线程被线程池复用\n\n**参考答案**　C\n\n方法结束后栈帧弹出，本地变量随之失效，其引用的对象若无其他引用即可被回收，无需手动置 null，因此 C 最不可能是原因。静态集合、无界缓存、线程池中 ThreadLocal 未 remove 都是典型泄漏来源。",
+    "knowledgePoints": [
+      "java-kp-0003"
+    ],
+    "estimatedMinutes": 16,
+    "practiceQuestionIds": [
+      "mod-java-basic-q-24",
+      "mod-java-basic-q-13"
+    ]
   }
 ]
